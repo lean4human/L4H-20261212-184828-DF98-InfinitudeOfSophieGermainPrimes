@@ -31,8 +31,8 @@
         "locator": "Sophie Germain Prime in MathWorld, opening paragraph, version dated December 1, 2026. The author listed here wrote the cited formulation. The historical proposer of the standalone question is undetermined.",
         "path": "README.md",
         "prior_credit": "Sophie Germain studied primes of this kind in her work on the first case of Fermat’s Last Theorem. Leonard Eugene Dickson posed the general conjecture on simultaneous prime values of linear forms in 1904. This question is its specialization to the two forms in the statement. The Formal Conjectures Authors recorded the infinitude proposition in Lean.",
-        "revision": "8e7a707bcd166f1e4661bddd27e30f9116385f19",
-        "sha256": "8d764c1be01a78b31f52b4ba2a54e40ec82654c0078f74807f329b2a747e4b77"
+        "revision": "7bf2084474e8992a4d3ac10e34e166a236bc658e",
+        "sha256": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48"
       },
       "state": "preparing",
       "target_digest": "ef39c36efb72dbb7c2ff96ac19ea5ca0bddfc4e86c8c499c6c07aab148d05bd8"
