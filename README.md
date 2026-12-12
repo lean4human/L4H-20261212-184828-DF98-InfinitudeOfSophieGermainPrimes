@@ -1,3 +1,19 @@
+# Infinitude of Sophie Germain Primes
+
+## Original statement
+
+Are there infinitely many primes $p$ for which $2p+1$ is also prime?
+
+## Source or original work
+
+Eric W. Weisstein, Sophie Germain Prime, MathWorld, opening paragraph, version dated December 1, 2026. It records the question of infinitude. The first proposer and date of the standalone question are undetermined.
+
+## Definitions and assumptions
+
+The variable $p$ ranges over the natural numbers $\mathbb{N}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
