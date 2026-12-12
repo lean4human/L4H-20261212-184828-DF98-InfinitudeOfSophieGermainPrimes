@@ -24,6 +24,30 @@
           "value": "Lean 目标固定了同时满足两项素性条件的自然数有无穷多个这一命题。证明该命题或证明其否定都能回答原问。"
         }
       },
+      "review": {
+        "boundary_cases": "The cases p=0 and p=1 fail the first primality condition. The inputs p=2 and p=3 qualify because their partners are 5 and 7. The input p=7 fails the second condition because its partner is 15.",
+        "correspondence": {
+          "conclusion": "The subtype of qualifying natural numbers is infinite, which is equivalent to the existence of a qualifying p above every natural bound.",
+          "correspondence": "The binder, both primality tests, the affine expression and the infinitude quantifier account for the whole mathematical question. A proof of the proposition answers it affirmatively, and a proof of its negation establishes finiteness.",
+          "definitions": "A Sophie Germain prime is a natural number p for which p and 2p+1 are prime. The set comprehension uses the two corresponding Nat.Prime predicates and forms the subtype of qualifying natural numbers.",
+          "hypotheses": "The statement imposes both primality tests on every member of the set whose infinitude is at issue. The closed proposition has zero external hypotheses and zero free parameters.",
+          "reviewer": "site-review-h3wUr7hXg6Mi8vIyaY2f5_1_hKskcPvprY54i3-0LtE",
+          "scope": "The target covers the standalone Sophie Germain prime question in the opening paragraph of the MathWorld snapshot dated December 1, 2026. The same scope appears in Dickson.infinite_safe_primes at the pinned Formal Conjectures revision.",
+          "source_statement": "In the first paragraph of the MathWorld entry, Eric W. Weisstein defines a Sophie Germain prime and records the open question of whether there are infinitely many of them. Both frozen statements express that question directly."
+        },
+        "dependencies": "The file imports Mathlib for Nat.Prime and Infinite. The statement requires only natural-number arithmetic, conjunction and a subtype. Its correspondence with the pinned Formal Conjectures entry is a comparison of statements.",
+        "domains": "The candidate p and the computed value 2p+1 are natural numbers. Infinitude is asserted of the subtype of natural numbers meeting both primality conditions.",
+        "evidence": {
+          "audit_sha256": "794b306169e84d393c0c2d045f0e70966d8d6b1158e17240791254c20efc3f51",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2d3272b11a5e39f18df9c7550eaf7da3bccefcda109b01603e712b9dd1421e59"
+        },
+        "nonvacuity": "The qualifying subtype contains p=2 and p=3. Infinitude requires witnesses beyond every finite bound, so these examples exhibit the predicate without settling its infinitude.",
+        "preparer": "site-publication-7bf2084474e8992a4d3ac10e34e166a236bc658e",
+        "reviewer": "site-review-h3wUr7hXg6Mi8vIyaY2f5_1_hKskcPvprY54i3-0LtE",
+        "source_sha256": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48",
+        "target_digest": "ef39c36efb72dbb7c2ff96ac19ea5ca0bddfc4e86c8c499c6c07aab148d05bd8"
+      },
       "source": {
         "authors": [
           "Eric W. Weisstein"
@@ -34,7 +58,7 @@
         "revision": "7bf2084474e8992a4d3ac10e34e166a236bc658e",
         "sha256": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ef39c36efb72dbb7c2ff96ac19ea5ca0bddfc4e86c8c499c6c07aab148d05bd8"
     }
   }
