@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The variable $p$ ranges over the natural numbers $\\mathbb{N}$.",
+      "id": "natural_domain",
+      "lean_fragment": "p : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "primes $p$",
+      "id": "prime_input",
+      "lean_fragment": "Nat.Prime p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$2p+1$ is also prime",
+      "id": "prime_affine_value",
+      "lean_fragment": "Nat.Prime (2 * p + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "是否有无穷多个素数 $p$，使得 $2p+1$ 也是素数？",
+      "id": "infinitude",
+      "lean_fragment": "Infinite {p : ℕ | Nat.Prime p ∧ Nat.Prime (2 * p + 1)}",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7bf2084474e8992a4d3ac10e34e166a236bc658e",
+  "reading": {
+    "en": {
+      "contribution": "The frozen Lean proposition asserts that infinitely many primes have the property that doubling them and adding one yields another prime. A proof of the proposition or its negation would settle the question.",
+      "credit": "Eric W. Weisstein records the question in MathWorld. The first proposer and year of the standalone question are undetermined in the sources reviewed. Sophie Germain studied primes of this form, Leonard Eugene Dickson posed the general linear-forms conjecture in 1904, and the Formal Conjectures Authors recorded this special case in Lean.",
+      "motivation": "This asks whether there are infinitely many Sophie Germain primes. Her study of these primes connects the question to the first case of Fermat’s Last Theorem.",
+      "statement": "Are there infinitely many primes $p$ for which $2p+1$ is also prime?",
+      "title": "Infinitude of Sophie Germain Primes"
+    },
+    "zh": {
+      "contribution": "冻结的 Lean 命题断言，有无穷多个素数在翻倍后加一仍为素数。证明该命题或其否定都能回答原问。",
+      "credit": "埃里克·魏斯坦在 MathWorld 记载了这个问题。已核材料未能确定这一独立问题的首提者和首提年份。索菲·热尔曼研究过这类素数，伦纳德·尤金·迪克森在 1904 年提出一般的线性式猜想，Formal Conjectures 作者用 Lean 记录了这一特例。",
+      "motivation": "这个问题问索菲·热尔曼素数是否有无穷多个。这类素数的研究与费马大定理第一情形有关。",
+      "statement": "是否有无穷多个素数 $p$，使得 $2p+1$ 也是素数？",
+      "title": "索菲·热尔曼素数的无穷性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-184828-DF98-InfinitudeOfSophieGermainPrimes",
+  "review_scope": {
+    "boundary_cases": "The cases p=0 and p=1 fail the first primality condition. The inputs p=2 and p=3 qualify because their partners are 5 and 7. The input p=7 fails the second condition because its partner is 15.",
+    "correspondence": {
+      "conclusion": "The subtype of qualifying natural numbers is infinite, which is equivalent to the existence of a qualifying p above every natural bound.",
+      "correspondence": "The binder, both primality tests, the affine expression and the infinitude quantifier account for the whole mathematical question. A proof of the proposition answers it affirmatively, and a proof of its negation establishes finiteness.",
+      "definitions": "A Sophie Germain prime is a natural number p for which p and 2p+1 are prime. The set comprehension uses the two corresponding Nat.Prime predicates and forms the subtype of qualifying natural numbers.",
+      "hypotheses": "The statement imposes both primality tests on every member of the set whose infinitude is at issue. The closed proposition has zero external hypotheses and zero free parameters.",
+      "reviewer": "site-review-h3wUr7hXg6Mi8vIyaY2f5_1_hKskcPvprY54i3-0LtE",
+      "scope": "The target covers the standalone Sophie Germain prime question in the opening paragraph of the MathWorld snapshot dated December 1, 2026. The same scope appears in Dickson.infinite_safe_primes at the pinned Formal Conjectures revision.",
+      "source_statement": "In the first paragraph of the MathWorld entry, Eric W. Weisstein defines a Sophie Germain prime and records the open question of whether there are infinitely many of them. Both frozen statements express that question directly."
+    },
+    "dependencies": "The file imports Mathlib for Nat.Prime and Infinite. The statement requires only natural-number arithmetic, conjunction and a subtype. Its correspondence with the pinned Formal Conjectures entry is a comparison of statements.",
+    "domains": "The candidate p and the computed value 2p+1 are natural numbers. Infinitude is asserted of the subtype of natural numbers meeting both primality conditions.",
+    "nonvacuity": "The qualifying subtype contains p=2 and p=3. Infinitude requires witnesses beyond every finite bound, so these examples exhibit the predicate without settling its infinitude.",
+    "preparer": "site-publication-7bf2084474e8992a4d3ac10e34e166a236bc658e",
+    "reviewer": "site-review-h3wUr7hXg6Mi8vIyaY2f5_1_hKskcPvprY54i3-0LtE",
+    "source_sha256": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48",
+    "target_digest": "ef39c36efb72dbb7c2ff96ac19ea5ca0bddfc4e86c8c499c6c07aab148d05bd8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Eric W. Weisstein"
+    ],
+    "locator": "Sophie Germain Prime in MathWorld, opening paragraph, version dated December 1, 2026. The author listed here wrote the cited formulation. The historical proposer of the standalone question is undetermined.",
+    "path": "README.md",
+    "prior_credit": "Sophie Germain studied primes of this kind in her work on the first case of Fermat’s Last Theorem. Leonard Eugene Dickson posed the general conjecture on simultaneous prime values of linear forms in 1904. This question is its specialization to the two forms in the statement. The Formal Conjectures Authors recorded the infinitude proposition in Lean.",
+    "revision": "7bf2084474e8992a4d3ac10e34e166a236bc658e",
+    "sha256": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48"
+  },
+  "source_digest": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48",
+  "sources": {
+    "README.md": {
+      "sha256": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  Infinite {p : ℕ | Nat.Prime p ∧ Nat.Prime (2 * p + 1)}\n",
+    "state": "preparing",
+    "target_digest": "ef39c36efb72dbb7c2ff96ac19ea5ca0bddfc4e86c8c499c6c07aab148d05bd8"
+  },
+  "target_id": "proposition"
+}
