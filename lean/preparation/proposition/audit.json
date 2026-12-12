@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The binder admits 0 and 1 as inputs to the predicate, and Nat.Prime p excludes each from the subtype.",
+      "clause": "natural_domain",
+      "conclusion": "The target asks whether infinitely many distinct elements of the natural-number domain satisfy both membership conditions.",
+      "definitions": "The Lean type ℕ is the type of natural numbers, and both arithmetic operations in 2 * p + 1 take place in that type.",
+      "dependencies": "The domain is built into Lean, and the expression uses the standard arithmetic on natural numbers.",
+      "hypotheses": "The two membership conditions impose primality on the natural input and the corresponding natural output.",
+      "nonvacuity": "The natural input 2 qualifies because both 2 and its partner 5 are prime.",
+      "quantifiers": "The binder ranges over all natural numbers in forming the subtype whose infinitude is asserted.",
+      "scope_and_credit": "Both frozen assumption sections make the natural-number domain explicit, and the pinned Formal Conjectures declaration uses the same domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The input 1 has prime partner 3, and its failure of Nat.Prime p excludes it from the subtype.",
+      "clause": "prime_input",
+      "conclusion": "Every witness counted by the infinitude claim must be a prime natural number.",
+      "definitions": "Nat.Prime p is the standard predicate that the natural number p is prime.",
+      "dependencies": "The predicate is supplied by Mathlib and is applied directly to the natural input.",
+      "hypotheses": "The input prime condition is the first conjunct of subtype membership.",
+      "nonvacuity": "The prime p=3 has the prime partner 7 and supplies a member of the subtype.",
+      "quantifiers": "Each potential member of the infinite subtype is tested for primality at its own value p.",
+      "scope_and_credit": "The first primality condition agrees with Weisstein’s definition and with the predicate for p in the pinned declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The input p=2 has prime partner 5 and qualifies, while p=7 has composite partner 15 and fails the second test.",
+      "clause": "prime_affine_value",
+      "conclusion": "The counted inputs are primes whose partner 2p+1 is prime as well.",
+      "definitions": "The expression 2 * p + 1 is twice p plus one, computed using natural-number multiplication and addition.",
+      "dependencies": "The partner is computed by natural arithmetic and tested with the same Mathlib primality predicate as the input.",
+      "hypotheses": "The second conjunct requires Nat.Prime (2 * p + 1) jointly with Nat.Prime p.",
+      "nonvacuity": "The first qualifying input listed by MathWorld is p=2, and direct substitution gives its prime partner 5.",
+      "quantifiers": "For every candidate p, the second primality test applies to the value determined by that same p.",
+      "scope_and_credit": "The frozen affine expression agrees with the definition in Weisstein’s opening paragraph and with the expression in Dickson.infinite_safe_primes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For any natural bound B, only finitely many inputs satisfy p ≤ B, so infinitude requires witnesses beyond B.",
+      "clause": "infinitude",
+      "conclusion": "The positive statement asserts infinitude of exactly the class named in both languages, and its negation establishes that this class is finite.",
+      "definitions": "The subtype consists of each natural number p together with evidence that both prime tests hold.",
+      "dependencies": "The target imports Mathlib and states the proposition using the typeclass Infinite. The corresponding pinned declaration ends in sorry and records an open statement.",
+      "hypotheses": "This closed proposition has no external hypotheses, and the conjunction supplies the complete membership condition.",
+      "nonvacuity": "Qualifying inputs exist at p=2 and p=3, and the claim of infinitude still requires qualifying inputs of arbitrarily large size.",
+      "quantifiers": "Infinite on the subtype requires infinitely many distinct qualifying natural inputs, equivalently a qualifying input above every natural bound.",
+      "scope_and_credit": "The Chinese question preserves the quantifier in the English question and the open status reported by Weisstein. The pinned Formal Conjectures statement has the same mathematical scope.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2d3272b11a5e39f18df9c7550eaf7da3bccefcda109b01603e712b9dd1421e59",
+  "repository": "lean4human/L4H-20261212-184828-DF98-InfinitudeOfSophieGermainPrimes",
+  "reviewer_operation": "site-review-h3wUr7hXg6Mi8vIyaY2f5_1_hKskcPvprY54i3-0LtE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first sentence of the MathWorld opening paragraph identifies the class by requiring p to be prime and 2p+1 to be prime. Its final sentence records that the infinitude of the class is open. The frozen English and Chinese questions preserve both prime tests, the expression 2p+1 and the infinitude quantifier, and both assumption sections specify the natural-number domain. The closed Lean definition is the infinitude of precisely that subtype. A proof of the definition or of its negation resolves the entire yes-or-no question. Later examples, records and applications in the source concern members of the class and add no premises to the question.",
+  "source_digest": "1bdd185292dd37bed857eeb79462686c55569b67db6f29914b029491ff25bc48",
+  "target_id": "proposition"
+}
